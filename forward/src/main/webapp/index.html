@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Forward and Redirect Demo</title>
+</head>
+<body>
+    <h2>Request Forwarding & Redirection Example</h2>
+
+    <form action="ForwardServlet" method="post">
+        <input type="hidden" name="action" value="forward">
+        <input type="submit" value="Forward Request">
+    </form>
+
+    <form action="RedirectServlet" method="post">
+        <input type="hidden" name="action" value="redirect">
+        <input type="submit" value="Redirect Request">
+    </form>
+</body>
+</html>
